@@ -755,15 +755,15 @@ class AdversarialModel(BaseModel):
                             image = 255 * ((image[0] + 1) / 2)
                             image = image.cpu().numpy()
                             cv2.imwrite(
-                                "/kaggle/working/test-fake/fw" + str(idx) + ".png",
+                                "/kaggle/working/test-fake/SpiS" + str(idx) + ".png",
                                 image,
                             )
                             with open(
-                                "/kaggle/working/test-fake/fw.txt",
+                                "/kaggle/working/test-fake/SpiS.txt",
                                 "a",
                             ) as f:
                                 label_str = ''.join(lbs[:lb_len[i] // self.opt.char_width])
-                                f.write(f"fw{idx}.png\t{label_str}\n")
+                                f.write(f"SpiS{idx}.png\t{label_str}\n")
                             idx += 1
                             pbar.update(1)
                 except StopIteration:
