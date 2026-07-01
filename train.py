@@ -3,7 +3,8 @@ from datetime import datetime
 import argparse
 
 from lib.utils import yaml2config
-from networks import get_model
+from networks.model32 import AdversarialModel as AdversarialModel32
+from networks.model64 import AdversarialModel as AdversarialModel64
 import torch
 
 try:
@@ -38,7 +39,18 @@ if __name__ == "__main__":
 
     cfg['device'] = str(DEVICE)
 
+    if(cfg.img_height==64):
+        all_models = {
+            'adversarial_model': AdversarialModel64
+        }
+    else:
+        all_models = {
+            'adversarial_model': AdversarialModel32
+        }
 
+    def get_model(name):
+     return all_models[name]
+    
     model = get_model(cfg.model)(cfg, logdir)
     
     # Check and load checkpoint
