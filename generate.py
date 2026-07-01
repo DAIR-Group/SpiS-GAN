@@ -6,7 +6,7 @@ import torch
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--config", type=str, default="./configs/SpiS_gan_iam.yml")
+    parser.add_argument("--config", type=str, default="./configs/SpiS_gan_iam_32.yml")
     parser.add_argument("--random_lexicon", action="store_true", help="Use random lexicon for fake text")
     args = parser.parse_args()
 
