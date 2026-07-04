@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 Datasets and checkpoints are available here:
 
-[Google Drive: SpiS-GAN datasets and checkpoints](https://drive.google.com/drive/folders/1nHfbWIZUfjs0iYxerhbI9DBaY0LAJHWE?usp=sharing)
+[Hungging Face: SpiS-GAN datasets and checkpoints](https://huggingface.co/datasets/DuyHieu63/SpiS_GAN)
 
 Current release status:
 
@@ -131,13 +131,4 @@ Main configuration files:
 ```
 
 ## Citation
-
-If you use this repository, please cite:
-
-```bibtex
-@misc{spisgan,
-  title  = {SpiS-GAN: Spiral-Modulated Handwriting Synthesis with Star Operation},
-  author = {TODO},
-  year   = {TODO}
-}
-```
+Updating...
