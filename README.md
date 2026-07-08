@@ -7,7 +7,7 @@ SpiS-GAN is a GAN-based handwriting synthesis framework designed to generate rea
 
 ## Overview
 <p align="center">
-  <img src="./docs/architecture.png" alt="Overview of SpiS-GAN" width="92%" />
+  <img src="./docs/architecture.png" alt="Overview of SpiS-GAN" width="80%" />
 </p>
 
 ## Installation
@@ -102,16 +102,16 @@ Main configuration files:
 
  ## Handwriting synthesis and reconstruction results on IAM dataset
 <p align="center">
-  <img src="./docs/Visualization_gen.png" alt="English handwriting generation results" width="92%" />
+  <img src="./docs/Visualization_gen.png" alt="English handwriting generation results" width="80%" />
 </p>
 
 <p align="center">
-  <img src="./docs/Visualization_reconstruction.png" alt="English handwriting reconstruction results" width="92%" />
+  <img src="./docs/Visualization_reconstruction.png" alt="English handwriting reconstruction results" width="80%" />
 </p>
 
 ## Handwriting synthesis results on HANDS-VNOnDB dataset
 <p align="center">
-  <img src="./docs/Visualization_Vietnamese.png" alt="Vietnamese handwriting generation results" width="92%" />
+  <img src="./docs/Visualization_Vietnamese.png" alt="Vietnamese handwriting generation results" width="80%" />
 </p>
 
 ## Repository Structure
