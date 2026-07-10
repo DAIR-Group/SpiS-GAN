@@ -131,4 +131,16 @@ Main configuration files:
 ```
 
 ## Citation
-Updating...
+If you use this repository, please cite:
+
+```bibtex
+@misc{hieu2026spisganspiralmodulatedhandwritingsynthesis,
+  title         = {SpiS-GAN: Spiral-Modulated Handwriting Synthesis with Star Operation},
+  author        = {Nguyen Duy Hieu and Dang Hoai Nam and Pham Hoang Giap and Quang Huu Hieu and Vo Nguyen Le Duy},
+  year          = {2026},
+  eprint        = {2607.06949},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2607.06949}
+}
+```
