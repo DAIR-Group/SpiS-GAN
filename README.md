@@ -1,8 +1,13 @@
 # SpiS-GAN: Spiral-Modulated Handwriting Synthesis with Star Operation
+SpiS-GAN is a GAN-based handwriting synthesis framework designed to generate realistic, legible, and writer-consistent handwriting for improving downstream handwritten text recognition (HTR) systems.
 
 ## Introduction
 This repository contains the reference code and dataset for the paper:
-SpiS-GAN is a GAN-based handwriting synthesis framework designed to generate realistic, legible, and writer-consistent handwriting for improving downstream handwritten text recognition (HTR) systems.
+
+**[SpiS-GAN: Spiral-Modulated Handwriting Synthesis with Star Operation](https://arxiv.org/abs/2607.06949)**
+
+Nguyen Duy Hieu, Dang Hoai Nam, Pham Hoang Giap, Quang Huu Hieu, Vo Nguyen Le Duy
+
 
 
 ## Overview
