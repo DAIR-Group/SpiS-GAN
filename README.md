@@ -8,7 +8,22 @@ This repository contains the reference code and dataset for the paper:
 
 Nguyen Duy Hieu, Dang Hoai Nam, Pham Hoang Giap, Quang Huu Hieu, Vo Nguyen Le Duy
 
+<br>
 
+<p align="center">
+  <a href="https://huggingface.co/datasets/DuyHieu63/SpiS_GAN">
+    <img src="https://img.shields.io/badge/🤗_Hugging_Face-Datasets-FFD21E.svg" alt="Hugging Face Datasets">
+  </a>
+  <a href="https://github.com/DAIR-Group/SpiS-GAN">
+    <img src="https://img.shields.io/badge/GitHub-Repo-181717.svg?logo=github" alt="GitHub Repo">
+  </a>
+  <a href="https://opensource.org/licenses/MIT">
+    <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License MIT">
+  </a>
+  <a href="https://arxiv.org/abs/2607.06949">
+    <img src="https://img.shields.io/badge/arXiv-2607.06949-b31b1b.svg" alt="arXiv">
+  </a>
+</p>
 
 ## Overview
 <p align="center">
