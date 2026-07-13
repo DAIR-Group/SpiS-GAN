@@ -11,6 +11,9 @@ Nguyen Duy Hieu, Dang Hoai Nam, Pham Hoang Giap, Quang Huu Hieu, Vo Nguyen Le Du
 <br>
 
 <p align="center">
+  <a href="https://huggingface.co/DAIR-Group/SpiS-GAN">
+    <img src="https://img.shields.io/badge/🤗_Hugging_Face-Models-FFD21E.svg" alt="Hugging Face Models">
+  </a>
   <a href="https://huggingface.co/datasets/DuyHieu63/SpiS_GAN">
     <img src="https://img.shields.io/badge/🤗_Hugging_Face-Datasets-FFD21E.svg" alt="Hugging Face Datasets">
   </a>
