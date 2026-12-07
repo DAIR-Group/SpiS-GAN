@@ -46,7 +46,7 @@ pip install -r requirements.txt
 
 Datasets and checkpoints are available here:
 
-[Hungging Face: SpiS-GAN datasets and checkpoints](https://huggingface.co/datasets/DuyHieu63/SpiS_GAN)
+[Hugging Face: SpiS-GAN datasets and checkpoints](https://huggingface.co/datasets/DuyHieu63/SpiS_GAN)
 
 Current release status:
 
@@ -63,6 +63,8 @@ Expected files:
 
 ```text
 data/
+|-- bestIAM.pth           # Pretrained IAM 32px checkpoint
+|-- bestVN.pth            # Pretrained Vietnamese 32px checkpoint
 |-- train_32.hdf5         # IAM train/validation split
 |-- test_32.hdf5          # IAM test split
 |-- train_vn.h5           # Vietnamese train/validation split
