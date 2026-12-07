@@ -22,7 +22,6 @@ from lib.utils import draw_image, get_logger, AverageMeterManager, option_to_str
 from networks.rand_dist import prepare_z_dist, prepare_y_dist
 from networks.loss import FDL_loss
 from networks.edgesobelloss import EdgeSobelLoss
-import wandb
 
 
 class BaseModel(object):
