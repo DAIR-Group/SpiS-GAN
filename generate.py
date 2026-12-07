@@ -11,11 +11,18 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     cfg = yaml2config(args.config)
+    DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if DEVICE.type == "cuda":
+        print(f"[INFO] CUDA available. Using device: {DEVICE} - {torch.cuda.get_device_name(DEVICE)}")
+    else:
+        print("[INFO] CUDA not available. Falling back to CPU.")
+    cfg['device'] = str(DEVICE)
+
     logdir = os.path.join("runs", os.path.basename(args.config)[:-4])
-    model = get_model(cfg.model)(cfg, logdir)
+    model = get_model(cfg.model, cfg.img_height)(cfg, logdir)
 
     if cfg.ckpt and os.path.exists(cfg.ckpt):
-        print(f"Loading checkpoint from {cfg}")
+        print(f"Loading checkpoint from {cfg.ckpt}")
         model.load(cfg.ckpt, cfg.device)
     else:
         print("No valid checkpoint found, using random weights.")

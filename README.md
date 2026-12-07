@@ -73,6 +73,8 @@ data/
 
 ## Training
 
+> **Note:** `configs/SpiS_gan_iam_32.yml` and `configs/SpiS_gan_vn_32.yml` have `ckpt` pre-set to `./data/bestIAM.pth` and `./data/bestVN.pth`. If you have already downloaded the checkpoints into `./data/` and want to **train from scratch**, set `ckpt: ''` in the YAML config before running `train.py`; otherwise `train.py` will load the checkpoint and resume from its saved epoch (`Epoch 98` for `bestIAM.pth`, `Epoch 73` for `bestVN.pth`). On an 8 GB GPU, you can also lower `training.batch_size` from `8` to `4` if needed.
+
 Train on English handwriting data:
 
 ```console

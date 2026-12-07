@@ -6,3 +6,7 @@ scikit-learn
 numpy
 matplotlib
 PyYAML
+timm
+scipy
+Pillow
+tqdm
